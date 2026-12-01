@@ -1,15 +1,16 @@
 <u>Crude mortalitiy - 28d, unadjusted, based on some study</u>
+(crude mortality - ie. just if they have this finding, can be treated or not, they didnt measure)
 1. ANO2 (30-40%) - have to be v ill to get an anaerobe in the blood with ++dz burden
 2. Yeast (25-30%)
 3. Staph aureus (22%) - ie. 1 in 5 people dead within a month
 4. Negative blood culture (9%) - this means they did the bcx for a reason 
 5. GNBs (8%)
-(crude mortality - ie. just if they have this finding, can be treated or not, they didnt measure)
 
 <u>"Repeat blood cultures till clear"</u>
 Dr. Coburn - NOT needed routinely
 	only need it in specific cases 
-		Staph aureus bactermia - need to rpt cx in 48-72h since needed to call it complicated vs uncomplicated
+		Staph aureus bactermia - need to rpt cx in 48h since needed for risk stratification, also timing of therapy starts from first negative blood cultures so have to repeat till clear
+		other cases not needed eg. GNB bacteremia
 Some variable practice between ID physicians
 
 ---
@@ -42,7 +43,8 @@ general info
 			- Old: Risk factors for occult infection OR confirmed metastatic infection → classified as complicated → generally 4-6 weeks.
 			- New: Risk factors → more extensive Ix to exclude occult infection. If adequately excluded → 14 days, even in increased-risk SAB. Confirmed deep infection → prolonged Tx.
 				IDSA wording: "increased-risk SAB" = "SAB with at least one risk factor for infection of deep tissues, metastatic foci, or relapse"
-			- Important caveat: Risk factors can still influence duration when uncertainty remains, particularly persistent bacteremia ≥48h or an incomplete/inconclusive workup, where >14 days may be warranted.
+			- Important caveat: Risk factors can still influence duration when uncertainty remains, particularly persistent bacteremia ≥48h or an incomplete/inconclusive workup, where >14 days may be warranted.\
+	GPCs in clusters = staph (think like staff like to cluster together; they dont like to form lines (chains)
 
 assess risk of metastatic infxn: key RFs = (1) community-onset, (2) +BCx ≥48h, (3) intracardiac device/prosth-valve; other RF: IVDU, valve dz, vascular graft, unknown source
 	- look for source/portal of entry: IVDU, PIV w thrombophlebitis, CVC/line, SSTI, wounds
@@ -73,13 +75,13 @@ mx
 	A) Ø deep/metastatic focus after adequate Ix → 2wk 
 		NOTE: incl presence of prosthesis with confidence not infected eg. based on imaging
 	B)  concern/ confirmed metastitic focus → longer duration
-	- Ø focus found BUT occult infxn not confidently excluded → consider >2wk (persistent +BCx, incomplete Ix, retained intracardiac device/vascular graft)
-		NOTE: CIED → TEE + ID/EP for extraction even if Ø proven device infxn 
-		(HRS: extraction indicated if lead infxn or persistent SAB >4d; reasonable otherwise)
-		NOTE: infected line is typically the primary source/portal of entry of SAB, not a metastatic or deep-seated focus if removed.
-			BUT septic thrombophlebitis (infected thrombus associated w line) → deep/endovascular focus → prolonged Tx
-	- confirmed deep/metastatic infxn → prolonged focus-specific Tx (often 4–6wk)
-	- duration counts from 1st -ve BCx (or later source control)
+		B1. Ø focus found BUT occult infxn not confidently excluded → consider >2wk (persistent +BCx, incomplete Ix, retained intracardiac device/vascular graft)
+			NOTE: CIED → TEE + ID/EP for extraction even if Ø proven device infxn 
+			(HRS: extraction indicated if lead infxn or persistent SAB >4d; reasonable otherwise)
+			NOTE: infected line is typically the primary source/portal of entry of SAB, not a metastatic or deep-seated focus if removed.
+				BUT septic thrombophlebitis (infected thrombus associated w line) → deep/endovascular focus → prolonged Tx
+		B2. confirmed deep/metastatic infxn → prolonged focus-specific Tx (often 4–6wk)
+		duration counts from 1st -ve BCx (or later source control)
 
 ---
 ### <u>CoNS/ CNST BACTEREMIA</u>
@@ -136,13 +138,17 @@ general info
 	Look for intraabdo, urinary source commonly 
 
 w/u
-	UA+cx, LEs, Abdo US too for biliary source or liver abscess if unclear, 
+	UA+cx, LEs, Abdo US too for biliary source or liver abscess if unclear
+	Klebsiella - if unclear source eg not urine, think liver abscess thus need liver imaging
+		esp HMV klebs pneumo (like to form liver abscess) 
+		RF: DM, asia, ask lab to perform string test (but not definitive test, send out to NLM)
+		get CT AP w IV contrast, if liver abscess ?drainage (if >4cm usually per Doshi) vs long abx, ID consult
 
 mx
 	CTX empirically if no hx MDR
-	BALANCE trial= predom GNB in study, 7d abx noninferior to 14d
-	Can step down to PO once stable and uncomplicated
-	-
-	Klebs - if unclear source eg not urine, think liver abscess need liver imaging, esp HMV klebs pneumo (like to form liver abscess) RF: DM, asia, ask lab to perform string test (but not definitive test, send out to NLM), get CT AP w IV contrast, if liver abscess ?drainage (if >4cm usually per Doshi) vs long abx, ID consult
+	duration/ oral 
+		BALANCE trial = predom GNB in study, 7d abx noninferior to 14d
+		Can step down to PO once stable and uncomplicated
+
 
 

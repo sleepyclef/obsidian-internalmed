@@ -20,6 +20,8 @@ who should we worry about getting invasive fungal disease
 	sometimes immunocompetent pts can still have it, for example cryptococcus gad 
 	for invasive pulm dz, specific risk factor is structurally abN lung due to more freq exposure to fungi and thus more likely to be colonized by fungi which can then go on to cause invasive pulmonary disease
 
+---
+
 <font color="#938953"><u>Candidemia</u></font> = not a lot of guess work, will grow in the usual bcx set that is sent
 Like Staph aureus - NEVER ignore; always requires treatment and workup; auto ID consult d/t high mortality (not auto ID consult at all sites though since no indep study showing mortality reduction)
 almost always health care associated
@@ -42,9 +44,6 @@ can travel to
 diagnostic/ pathogen 
 micro will say "Yeast seen, (candida spp or not)"
 
-| pathogen                                                                                                                              | suscpetible to Azole/ Echinocandin/ Ampho                                                                     |
-| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| C albicans <br>C dublenisesis <br>C glabrarata<br>C tropicalis<br>C parapsilosis<br>C krusei<br>C lusitaniae<br>C auris (v resistant) | +  +  +<br>+  +  +<br>dose-dep sus (800mg fluc)  +  +<br>+  +  + <br>±  ±  +<br>-  +  +<br>+  +  -<br>±  ±  ± |
 mx
 	empiric tx
 		most pts overnight/ empiric will end up with an echinocandin (good sus as per table above) rather than an azole to be safe 
@@ -55,6 +54,8 @@ mx
 	do NOT have to get a TTE always - if prolonged candidemia then consider TTE + other metastitic site ix 
 	echinocandins do not have penetration into CNS/ eyes 
 	tx duration = 14d of tx usually 
+
+---
 
 <font color="#938953"><u>Invasive pulmonary dz</u></font>
 ```
@@ -96,6 +97,8 @@ tx
 	empiric if concerned about this (eg. ICU pt, terrible PNA, possible immunocomp/ nodules or other concerning imaging findings)
 		amphotericin (liposomal safer, betetr s/e profile) is great empiric choice - broad spectrum for a lot of fungal infxns 
 
+---
+
 <font color="#938953"><u>Antifungals</u></font>
 3 main categories: azoles → echinocandins → ampho
 	![[Invasive Fungal Infections-1794436153445.webp|220]]
@@ -114,5 +117,9 @@ ampho
 	but it is the most broad across yeast, mold, and dimorphics as well
 	only IV 
 	does penetrate into CNS
+
+| pathogen                                                                                                                              | suscpetible to Azole/ Echinocandin/ Ampho                                                                     |
+| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| C albicans <br>C dublenisesis <br>C glabrarata<br>C tropicalis<br>C parapsilosis<br>C krusei<br>C lusitaniae<br>C auris (v resistant) | +  +  +<br>+  +  +<br>dose-dep sus (800mg fluc)  +  +<br>+  +  + <br>±  ±  +<br>-  +  +<br>+  +  -<br>±  ±  ± |
 https://emcrit.org/ibcc/antifungal/
 	![[Invasive Fungal Infections-1794505984583.webp|214]]

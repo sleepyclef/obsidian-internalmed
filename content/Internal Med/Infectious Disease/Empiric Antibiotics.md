@@ -1,11 +1,72 @@
-<u>Dr Couborn Approach</u>
+### <u>ANTIBIOTIC INFORMATION</u>
 
-| how easy to treat | G+                                                                    | G-                                                                                                    | ANO2 | OTHER                                                                               |
-| ----------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ---- | ----------------------------------------------------------------------------------- |
-| easy              | GAS <br>MSSA<br>Strep pneumo<br><br>Amp sens enterococcus<br>Listeria | (Enterobacterales, non-res)<br>E coli, Klebsiella, Proteus<br>                                        | Oral | Fungi (yeast)<br>- esp Candida<br><br>Viruses<br>- herpes                           |
-| hard              | MRSA<br>Amp res enterococcus<br>CoNS<br>corynebacterium               | (Enterobacterales, res)<br>ESBL<br>AmpC inducers (ECK)<br><br>(environmental)<br>PsA<br>Acinetobacter | Gut  | Parasites<br><br>Fungi (moulds)<br>- aspergillus <br><br>Viruses<br>- CMV/ HIV/ Hep |
-| very hard         | VRE<br>VRSA<br>(VISA - intermed resis)                                | Stenotrophomonas<br>CRO/CPE<br>MDR PsA                                                                | x    | Some parasites<br>Some fungi                                                        |
-|                   |                                                                       |                                                                                                       |      |                                                                                     |
+Penicillins (gram-positive predominant)
+	![[Empiric Antibiotics-1795726179154.webp|384]]
+- Penicillin is mostly for strep, staph aureus produces penicillinase, also good for syphillis (T pallidium) 
+- Cloxacillin was lab created specifically designed to fill the gap of stap aureus; now used for MSSA if can't use cefazolin (but cefazolin preferred as per SNAP trial) 
+- Amoxicillin is an amino-penicillin, Ampicillin IV as well,  start having a bit of basic GN coverage (E coli, Proteus - thats why sometimes can be used for UTI), also covers Listeria (note: may have certain easy anaerobes coverage but not count as anti-anaerobe since do not cover all the anaerobes)
+	- ampicillin is the IV equivalent of amoxicillin
+- Amox-clav now has beta lactamase inhibitor so covers staph aureus and also has more GN coverage (E coli, Proteus, Klebs, Hemophilus + Moraxella), also covers anaerobes 
+	- amp-sulbactam is IV equivalent of amox-clav; we now have IV amox-clav though
+- Pip-tazo just adds PsA coverage compared to amox-clav 
+
+Cephalosporins 
+	![[Empiric Antibiotics-1795726229710.webp|404]]
+- 1st gen = cephalexin (PO), cefadroxil (PO), cefazolin (IV)
+	- good strep and staph coverage and some GN (E coli, proteus, klebs), no reliable anaerobic coverage
+- 2nd gen = cefotoxitin (IV), cefuroxime (PO/IV), cefprozil (PO)
+	- these are not typically used in adult medicine, usually peds since have syrup version
+- 3rd gen (BBB starts at this level) = ceftriaxone (IV/IM), cefotaxime (IV - mostly peds as well since can't use CTX cuz biliary excreted and don't want to cause hyperbili in neonates), cefixime (PO - underutilized, oral ceftriaxone, good step down for PNA instead of amox-clav, some people dont believe in it due to penetration issues). 
+	- strep, staph and GN (E coli, proteus, hemophilus, moraxella) 
+	- can also use this to cover the low risk AmpC (the non-'ECK') 
+	- Ceftazidime (IV) is also 3rd gen since crosses BBB. Coverage is good for PsA unlike the other 3rd gens. Pip-tazo (another anti-PsA) does not cover BBB, so thats why use ceftaz instead.  
+- 4th gen = cefepime (IV - costly, dont tend to use here) 
+	- Covers PsA, ESBL, some AmpC
+- 5th gen = ceftobiprole (IV), ceftaroline (IV)
+	- Adds MRSA coverage - good if can't use usual MRSA agents
+- RULES: none cover enterococcus and none cover anaerobes
+
+Carbapenems
+	![[Empiric Antibiotics-1795726250864.webp|385]]
+- Ertapenem (IV) = compated to mero no 'APE' - no PsA, may not cover Enterococcus good (only talking about E faecalis, neither cover faecium), no acenetobacter (but rarerly see this)
+- Imipenem = not used much, lowers seizure threshold 
+- Meropenem (IV) 
+
+Other anti GP 
+	![[Empiric Antibiotics-1795726295764.webp|388]]
+- Vancomycin (IV) = all GP except VRE obv; + C diff (PO)
+- Linezolid (PO/IV) = all GP inc VRE, also has good anti-toxin effect now 
+- Clindamycin (PO/IV) = technically covers GP but has been used so much that resistance has emerged, does have anaerobic coverage (oral esp), used now for anti-toxin effect (nec fasc, toxic shock, but now linezolid also has good)
+
+FQs
+	![[Empiric Antibiotics-1795726381875.webp|362]]
+- Cipro (PO/IV) = mostly GNs, include PsA (only oral abx of PsA), in some cases can also cover ESBL and AmpC if lucky 
+- Levofloxacin (PO/IV) = called resp FQ since have more reliable GP coverage in addition to GN, + intracellular organisms (thats why with beta lactams have to add azithro etc but not with FQ) , can also cover ESBL and AmpC if lucky 
+- Moxifloxacin (PO/IV) = also a resp FQ similar as levo, has anaerobic coverage (in theory)
+
+Misc
+	![[Empiric Antibiotics-1795726417013.webp|352]]
+- Septra =can be used for community acquired MRSA (decent amount of strains from the community are susceptible), sometimes AmpC/ESBL (eg. in UTI if no other options) + weird things like Toxo, pneumocystis (PJP)
+- Azithromycin (PO/IV) = mostly used for intracellular organism coverage (usually in PNA) 
+- Doxycycline (PO) = also intracellular organisms if can't use azithro, + weird stuff like rickettsia, leptospirosis, covers MRSA
+- Nitrofurantoin (PO) = covers ESBL (but only if cystitis) 
+- Fosfomycin (PO/IV) = also covers ESBL, IV can be used for resistant GNs 
+
+MRSA PO options = doxy best, septra, sometimes FQ but need to check susceptibility
+PsA PO option = only cipro
+
+---
+
+### <u>MICROBIOLOGY</u>
+
+Classify based on how easy they are to kill
+![[Empiric Antibiotics-1792541695879.webp]]
+
+| ![[Empiric Antibiotics-1795725704337.webp\|346]] | ![[Empiric Antibiotics-1795725763440.webp\|314]] |
+| ------------------------------------------------ | ------------------------------------------------ |
+| ![[Empiric Antibiotics-1795725930399.webp\|341]] | ![[Empiric Antibiotics-1795725884066.webp\|313]] |
+| ![[Empiric Antibiotics-1795725979995.webp\|342]] | ![[Empiric Antibiotics-1795726077698.webp\|201]] |
+
 <u>Pearls about these micro-organisms</u>
 Gram negatives
 	Easy to kill/ tx
@@ -36,59 +97,6 @@ Intracellular organisms (Mycobateria, resp atypicals etc.) cannot be gram staine
 E coli and Proteus have less resistance 
 Klebsiella is universally resistant to ampicillin
 
-Ampicillin is the IV equivalent of Amoxicillin
-Amp-sulbactam is IV equivalent of Amox-clav; we now have IV amox-clav though
-
----
-
-<u>Abx</u>
-Penicillins (gram-positive predominant)
-- Penicillin is mostly for strep, staph aureus produces penicillinase, also good for syphillis (T pallidium) 
-- Cloxacillin was lab created specifically designed to fill the gap of stap aureus; now used for MSSA if can't use cefazolin (but cefazolin preferred as per SNAP trial) 
-- Amoxicillin is an amino-penicillin, Ampicillin IV as well,  start having a bit of basic GN coverage (E coli, Proteus - thats why sometimes can be used for UTI), also covers Listeria (note: may have certain easy anaerobes coverage but not count as anti-anaerobe since do not cover all the anaerobes)
-- Amox-clav now has beta lactamase inhibitor so covers stapha aureus and also has more GN coverage (E coli, Proteus, Klebs, Hemophilus + Moraxella), also covers anaerobes 
-- Pip-tazo just adds PsA coverage compared to amox-clav 
-
-Cephalosporins 
-- 1st gen = cephalexin (PO), cefadroxil (PO), cefazolin (IV)
-	- good strep and staph coverage and some GN (E coli, proteus, klebs), no reliable anaerobic coverage
-- 2nd gen = cefotoxitin (IV), cefuroxime (PO/IV), cefprozil (PO)
-	- these are not typically used in adult medicine, usually peds since have syrup version
-- 3rd gen (BBB starts at this level) = ceftriaxone (IV/IM), cefotaxime (IV - mostly peds as well since can't use CTX cuz biliary excreted and don't want to cause hyperbili in neonates), cefixime (PO - underutilized, oral ceftriaxone, good step down for PNA instead of amox-clav, some people dont believe in it due to penetration issues). 
-	- strep, staph and GN (E coli, proteus, hemophilus, moraxella) 
-	- can also use this to cover the low risk AmpC (the non-'ECK') 
-	- Ceftazidime (IV) is also 3rd gen since crosses BBB. Coverage is good for PsA unlike the other 3rd gens. Pip-tazo (another anti-PsA) does not cover BBB, so thats why use ceftaz instead.  
-- 4th gen = cefepime (IV - costly, dont tend to use here) 
-	- Covers PsA, ESBL, some AmpC
-- 5th gen = ceftobiprole (IV), ceftaroline (IV)
-	- Adds MRSA coverage - good if can't use usual MRSA agents
-- RULES: none cover enterococcus and none cover anaerobes
-
-Carbapenems
-- Ertapenem (IV) = compated to mero no 'APE' - no PsA, may not cover Enterococcus good (only talking about E faecalis, neither cover faecium), no acenetobacter (but rarerly see this)
-- Imipenem = not used much, lowers seizure threshold 
-- Meropenem (IV) 
-
-Other anti GP 
-- Vancomycin (IV) = all GP except VRE obv; + C diff (PO)
-- Linezolid (PO/IV) = all GP inc VRE, also has good anti-toxin effect now 
-- Clindamycin (PO/IV) = technically covers GP but has been used so much that resistance has emerged, does have anaerobic coverage (oral esp), used now for anti-toxin effect (nec fasc, toxic shock, but now linezolid also has good)
-
-FQs
-- Cipro (PO/IV) = mostly GNs, include PsA (only oral abx of PsA), in some cases can also cover ESBL and AmpC if lucky 
-- Levofloxacin (PO/IV) = called resp FQ since have more reliable GP coverage in addition to GN, + intracellular organisms (thats why with beta lactams have to add azithro etc but not with FQ) , can also cover ESBL and AmpC if lucky 
-- Moxifloxacin (PO/IV) = also a resp FQ similar as levo, has anaerobic coverage (in theory)
-
-Misc
-- Septra =can be used for community acquired MRSA (decent amount of strains from the community are susceptible), sometimes AmpC/ESBL (eg. in UTI if no other options) + weird things like Toxo, pneumocystis (PJP)
-- Azithromycin (PO/IV) = mostly used for intracellular organism coverage (usually in PNA) 
-- Doxycycline (PO) = also intracellular organisms if can't use azithro, + weird stuff like rickettsia, leptospirosis, covers MRSA
-- Nitrofurantoin (PO) = covers ESBL (but only if cystitis) 
-- Fosfomycin (PO/IV) = also covers ESBL, IV can be used for resistant GNs 
-
-MRSA PO options = doxy best, septra, sometimes FQ but need to check susceptibility
-PsA PO option = only cipro
-
 ---
 
 <u>Septic shock/ undifferentiated sepsis approach </u>
@@ -111,5 +119,5 @@ SA bacteremia
 
 ---
 
-![[Empiric Antibiotics-1792541695879.webp]]
+
 

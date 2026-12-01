@@ -1,3 +1,6 @@
+
+FEVER IN RETURNED TRAVELLER
+
 ```
 # Fever in returned traveller 
 rash (dengue, rickettsia), arthralgias (chikungunya), resp sx (viral, legionella), jaundice (acute Hep A/B/C/E, EBV, dengue, Q fever; cholangitis; liver abscess)
@@ -16,3 +19,6 @@ rash (dengue, rickettsia), arthralgias (chikungunya), resp sx (viral, legionella
 
 serology generally refers to testing blood for antibodies (immunoglobulins), most commonly IgM and IgG, against a specific pathogen.
 NOTE: EBV PCR (quanitification) is not a test for infectious, it is used to help diagnose malignancy ie. PTLD, EBV serology (VCA IgM) and monospot is for infection
+
+---
+
