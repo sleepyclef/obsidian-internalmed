@@ -1,3 +1,4 @@
+@use "sass:map";
 @use "./variables.scss" as *;
 
 // "Page sheet" look, Google Docs style. The note body sits on its own slightly
@@ -6,8 +7,11 @@
 // tablet only; mobile stays full width.
 
 :root[saved-theme="dark"] {
-  --sheet-bg: color-mix(in srgb, var(--light), white 4%);
-  --sheet-border: color-mix(in srgb, var(--lightgray) 70%, transparent);
+  // plain colours, not color-mix(), so older managed browsers (e.g. work
+  // Edge) still draw the sheet. Derived from the dark palette in
+  // quartz.config.yaml: --light + 4% white, and --lightgray at 70%.
+  --sheet-bg: #191716;
+  --sheet-border: rgba(43, 40, 37, 0.7);
   --sheet-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 28px rgba(0, 0, 0, 0.35);
 }
 
@@ -17,7 +21,8 @@
   --sheet-shadow: 0 1px 2px rgba(0, 0, 0, 0.06), 0 8px 28px rgba(0, 0, 0, 0.07);
 }
 
-@media all and not ($mobile) {
+// min-width, not `not ($mobile)`: older browsers ignore `not (...)` queries
+@media all and (min-width: #{map.get($breakpoints, mobile) + 1px}) {
   // the middle column: same width as the sheet, so the title lines up with
   // the sheet's edge
   .page[data-frame="default"] > #quartz-body > .center {
