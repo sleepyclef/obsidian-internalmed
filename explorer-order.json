@@ -89,6 +89,12 @@
       "Tick-Borne Diseases.md",
       "Fever of Unknown Origin.md",
       "Rare Diseases.md"
+    ],
+    "Critical Care": [
+      "Mechanical Ventilation.md",
+      "Neuroprognostication.md",
+      "Sedation.md",
+      "Miscellaneous.md"
     ]
   }
 }

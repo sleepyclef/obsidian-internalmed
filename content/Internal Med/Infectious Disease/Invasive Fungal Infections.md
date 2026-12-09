@@ -1,5 +1,5 @@
 <font color="#938953"><u>General pearls</u></font>
-*source: Dr. Alice Zhabokritsky ID Nov 2026*
+*sources: Dr. Alice Zhabokritsky ID Nov 2026*
 
 | yeast                          | mold                              | dimorphic                             |
 | ------------------------------ | --------------------------------- | ------------------------------------- |
@@ -19,6 +19,12 @@ who should we worry about getting invasive fungal disease
 	immunocompromised = steroids (or other meds), chemo (esp during periods of nutropenia), transplant, HIV (advanced), DM (poorly controlled)
 	sometimes immunocompetent pts can still have it, for example cryptococcus gad 
 	for invasive pulm dz, specific risk factor is structurally abN lung due to more freq exposure to fungi and thus more likely to be colonized by fungi which can then go on to cause invasive pulmonary disease
+
+areas/geography
+	blasto - endemic here in Ontario (esp northwest), dont even have to go far 
+	histo - mississipi river
+	cocciodes - arizona
+	cryptococcus gadeii is endemic in BC actually
 
 ---
 

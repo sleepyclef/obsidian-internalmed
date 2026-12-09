@@ -23,7 +23,7 @@ who
 Both IGRA and TST are 80-90% Sn and >95% Sp in immunocompetent, ↓Sn in immunocompromised (since this is a test that looks at how immune system reacts, cannot use to rule out if suspicious)
 	IGRA = preferred, more expensive, takes 2wks to come back, not affected by BCG 
 		available at UHN, Sickkids, SMH sends to Sickkids
-		outpatient - some labs charge pt $100+
+		outpatient - some labs charge pt $100+ - UPDATE: NOW GOING TO BE COVERED BY ONTARIO 
 	TST = cheaper, quicker (48-72h), may be affected by BCG after 1yo (low false positive rate if BCG at birth etc so should treat as real) 
 		5+mm if HIV, prior TB hx, CXR c/w prior TB, silicosis, immunosuppression
 		10+mm if DM, CKD, PWID 
