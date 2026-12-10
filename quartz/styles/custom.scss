@@ -178,3 +178,18 @@ article iframe.procedure-builder-frame {
   border-radius: 6px;
   background: var(--light);
 }
+
+.transclude .excalidraw-page {
+  width: 100%;
+  height: 420px;
+}
+
+.transclude .excalidraw-controls {
+  position: absolute;
+}
+
+blockquote.transclude > h1:has(+ article.excalidraw-page) {
+  font-size: inherit;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+}
