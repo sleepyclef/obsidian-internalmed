@@ -7,3 +7,5 @@ Open the [[(Attachments)/Excalidraw Trial Board.excalidraw|trial board]] to edit
 3. Use the **Text** tool to add a label, then return to this note to see the updated drawing.
 
 ![[(Attachments)/Excalidraw Trial Board.excalidraw||250]]
+
+trial smaller size
