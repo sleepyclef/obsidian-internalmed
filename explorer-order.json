@@ -34,7 +34,8 @@
       "Procedures",
       "Logistics",
       "POCUS",
-      "Resources"
+      "Resources",
+      "private"
     ],
     "Respirology": [
       "Pleural effusions.md",

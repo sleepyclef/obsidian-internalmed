@@ -67,7 +67,7 @@ decide if need sedation only vs sedation + analgesia
 		mild sedation = midaz + fent (lower doses of each)
 			fent 50-100mcg IV then 50mcg IV q3min as needed for analgesia
 			midaz 1mg IV then 0.5mg q2-5 min as needed for more sedation
-		deeper sedation = propofol + fent or ketamine alone
+		deeper sedation = propofol + fent or ketamine alone or other options 
 			fent 25-50mcg IV, allow analgesic effect few mins
 			prop 20-30mg IV, then 10-20mg q2-3min PRN
 			(if worried about BP w propofol can just use pressors and titrate if in ICU)
@@ -76,9 +76,9 @@ decide if need sedation only vs sedation + analgesia
 			ketamine 70-100mg IV 
 			then 30-50mg q5-10mins PRN
 			-- vs -- "midaket"
-			midaz 3-5mg IV, then 2mg IV q2-4min (titrate until sleep)
+			midaz 2-5mg IV, then 2mg IV q2-4min (titrate until sleep)
 			ketamine 50mg IV, then 25-50mg IV q2min (to achieve deeper sedation)
-			if arouses during procedure - additional 25-50mg ketamine q2min PRN +/- 1-2mg midaz q5min PRN
+			if rouses during procedure - additional 25-50mg ketamine q2min PRN +/- 1-2mg midaz q5min PRN
 			mediket source: https://emcrit.org/pulmcrit/midaket/
 			-- vs -- "ketafol"
 			ketamine 30-50mg 
